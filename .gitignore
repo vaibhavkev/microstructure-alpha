@@ -1,0 +1,8 @@
+# Raw tick data: ~110 MB of Binance aggTrades. Re-downloadable, see README.
+data/
+
+__pycache__/
+*.pyc
+
+# working notes, kept local
+study_doc.md
